@@ -1,0 +1,10 @@
+@"
+venv/
+__pycache__/
+*.pyc
+hymenoptera_data/
+hymenoptera_data.zip
+.vscode/
+.idea/
+~`$*
+"@ | Set-Content -Encoding ascii .gitignore
