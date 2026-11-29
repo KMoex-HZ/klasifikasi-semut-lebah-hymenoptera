@@ -26,4 +26,5 @@ python klasifikasi_hymenoptera.py
 - Khairunnisa Maharani
 - ihsan
 - qois
-- tessa
+- tarisya
+- anggi
